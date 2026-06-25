@@ -56,10 +56,23 @@ This *looks* like analysis because it cites a number, but the stat doesn't actua
 - **Bare lists / enumerations with no prose reasoning → drop** as low-info (e.g. a ranked list of 12 names with no argument). No usable discourse-style signal.
 - **Thread OPs are included** as data points alongside comments. Long OPs will be truncated by DistilBERT — acceptable, since the argument structure usually appears early.
 
-### Edge cases still to watch
+### Edge cases =
 - **Sarcasm / joke posts** (`reaction` vs `hot_take`): if the main content is an emotional jab with no real claim → `reaction`.
 - **Rhetorical-question takes** (`reaction` vs `hot_take`): a question really asserting a position → `hot_take`; pure venting → `reaction`.
 
+3 real edge case  examples
+
+- For any soccer heads, it's very interesting how similar they are. Both are considered small for their sport, both are crafty lefties who are elite scorers, both are stocky and sneaky quick but not considered elite in terms of athletic gifts, both are amazing at changing speeds and getting to their spots, neither of them are floppers, and both are proven winners. I'm curious if anyone else sees the similarities.. Edit: To be clear, I'm not saying Jalen has accomplished at 29 what Messi has accomplished at 38. The manner that the sports work are completely different. Messi got to go to whatever team he wanted, and Jalen had to play second fiddle to Luca before getting a chance to build up a Knicks team. That being said, Jalen won a high school championship, FIBA U19 championship, 2 college championships, NBA Cup Championship and NBA Finals. We'll see what he can accomplish at the end of his career, but they have some fun parallels.
+
+FLAG analysis: extended qualitative playstyle comparison
+
+- Knicks are supremely deserving. 16-3 this run I believe. Legendary performance, biggest â€œlock inâ€ in sports history after being down 2-1 to Atlanta Brunson is a legend man. A genuine legend. Canâ€™t tell the history of the nba without him now.
+
+FLAG reaction: celebratory but contains ranking facts
+
+- emoji:CAN: Canada Jalen Brunson is the greatest Knick of all time. He earned it! The king of New York!!
+
+FLAG reaction: celebratory but contains 'greatest ever' claim
 ---
 
 ## 4. Data Collection Plan
